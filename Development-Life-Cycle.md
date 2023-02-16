@@ -24,7 +24,9 @@
 
 <h2 id="analyse">🔎 Analyse</h2>
 
-***
+Figma ontwerp
+![FDND-design](https://user-images.githubusercontent.com/47314813/219452389-9075d91d-21d9-4bdf-8b0a-2e7a558eff11.png)
+
 
 
 <h2 id="bouw">🏗️ Bouw</h2>
